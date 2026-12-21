@@ -1,4 +1,4 @@
-[← Matt Gibson](README.md) · [A morning with Q](CRIMSON.md) · [Listening test](PIGEON.md)
+[← Matt Gibson](README.md) · [Crimson OS architecture](CRIMSON.md) · [Listening test](PIGEON.md)
 
 # What would you like to explore?
 
@@ -6,7 +6,7 @@ The public projects live in eight repositories. Each has its own code, documenta
 
 ## Build a personal operating system
 
-[**Crimson OS**](https://github.com/ultranetcommand-neo/Crimson-OS) is the starting point for developers. See how the shared workspace, bridge and cockpit fit together. [Read the design story first](CRIMSON.md) if you want to know why I’m building it.
+[**Crimson OS**](https://github.com/ultranetcommand-neo/Crimson-OS) is the starting point for developers. See how the shared workspace, bridge and cockpit fit together. [Read the architecture overview](CRIMSON.md) if you want to know why I’m building it.
 
 ## Follow a question from Scripture into mathematics
 
@@ -32,4 +32,4 @@ Related work in The Logos Invariant asks a third question. Can the evidence esta
 
 ## Off GitHub
 
-[Listen to Crimson Symphony](https://crimsonsymphony.com/) · [Books](https://mattgibson.net/books) · [Films](https://github.com/ultranetcommand-neo/logos-invariant/blob/main/videos/README.md) · [Datasets and demos](https://huggingface.co/UltranetCommand) · [Research record](https://orcid.org/0009-0001-4167-201X)
+[Films](https://github.com/ultranetcommand-neo/logos-invariant/blob/main/videos/README.md) · [Datasets and demos](https://huggingface.co/UltranetCommand) · [Research record](https://orcid.org/0009-0001-4167-201X)

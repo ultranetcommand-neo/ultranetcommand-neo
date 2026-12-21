@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 222" width="1200" height="222" role="img">
 <title>Matt Gibson | Crimson Symphony Media</title>
-<desc>Six gold guitar strings converge with a drawing of the 13 vertices and 78 edges of a 12-dimensional simplex.</desc>
+<desc>Projection of a 12-dimensional simplex with 13 vertices and 78 edges.</desc>
 <defs>
  <linearGradient id="b" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#250f1d"/><stop offset=".43" stop-color="#511225"/><stop offset=".77" stop-color="#300e1b"/><stop offset="1" stop-color="#160f1a"/></linearGradient>
  <radialGradient id="bloom"><stop stop-color="#ba354c" stop-opacity=".64"/><stop offset="1" stop-color="#a82644" stop-opacity="0"/></radialGradient>
- <linearGradient id="gold"><stop stop-color="#ffd2b1" stop-opacity="0"/><stop offset=".3" stop-color="#e6a276"/><stop offset=".75" stop-color="#f9e09e"/><stop offset="1" stop-color="#f9ba72"/></linearGradient>
 </defs>
 <rect width="1200" height="222" fill="url(#b)"/>
 <ellipse cx="737" cy="174" rx="479" ry="291" fill="url(#bloom)"/>
@@ -70,12 +69,6 @@
 <circle cx="996" cy="111" r="102" fill="none" stroke="#ffdcad" opacity=".23" stroke-width="1" stroke-dasharray="2 6"/>
 <circle cx="996" cy="111" r="145" fill="none" stroke="#ffdcad" opacity=".23" stroke-width="1" stroke-dasharray="2 6"/>
 <circle cx="996" cy="111" r="210" fill="none" stroke="#ffdcad" opacity=".23" stroke-width="1" stroke-dasharray="2 6"/>
-<path d="M417 62 C564 62 592 219 701 130 S846 20.7 985.0 20.7" stroke="url(#gold)" stroke-width="1.12" fill="none"/>
-<path d="M417 80 C564 80 592 204 701 121 S846 36.1 944.3 36.1" stroke="url(#gold)" stroke-width="1.36" fill="none"/>
-<path d="M417 98 C564 98 592 189 701 112 S846 68.7 915.4 68.7" stroke="url(#gold)" stroke-width="1.6" fill="none"/>
-<path d="M417 116 C564 116 592 174 701 103 S846 111.0 905.0 111.0" stroke="url(#gold)" stroke-width="1.84" fill="none"/>
-<path d="M417 134 C564 134 592 159 701 94 S846 153.3 915.4 153.3" stroke="url(#gold)" stroke-width="2.08" fill="none"/>
-<path d="M417 152 C564 152 592 144 701 85 S846 185.9 944.3 185.9" stroke="url(#gold)" stroke-width="2.3200000000000003" fill="none"/>
 <line x1="905.00" y1="111.00" x2="915.42" y2="68.71" stroke="#ffe1ad" opacity="0.94" stroke-width="1.6"/>
 <line x1="905.00" y1="111.00" x2="944.31" y2="36.11" stroke="#ffe1ad" opacity="0.62" stroke-width="1.12"/>
 <line x1="905.00" y1="111.00" x2="985.03" y2="20.66" stroke="#ffe1ad" opacity="0.62" stroke-width="1.12"/>
