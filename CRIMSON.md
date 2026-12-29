@@ -15,6 +15,10 @@ Crimson OS is designed to reduce the work of coordinating AI agents while keepin
 | Skunkworks | Turns research findings into prototypes and controlled experiments. |
 | Inspector General | Checks whether the available evidence supports a completion claim. |
 
+## Development and release model
+
+Active daily engineering runs privately on local multi-node hardware (`Crimson OS 3.1+`). The public [`Crimson-OS`](https://github.com/ultranetcommand-neo/Crimson-OS) repository holds the reviewed, sanitized reference release, updated at major milestones so visitors can inspect a stable, self-contained build without private credentials, personal notes, or half-finished experiments.
+
 ## Example decision
 
 An operator asks whether a deployment is running now. A signed record shows it was running two seconds ago. The current status check is denied.
