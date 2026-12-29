@@ -18,7 +18,7 @@ The public projects live in eight repositories. Each has its own code, documenta
 
 ## Decide what software can authorize
 
-[**Zero Drift Gate**](https://github.com/ultranetcommand-neo/Crimson_OS_Zero_Drift_Gate) asks whether a proposed tool action is allowed before an agent executes it, with an executable gate and Lean 4 proofs. ([DOI](https://doi.org/10.5281/zenodo.24850413))
+[**Zero Drift Gate**](https://github.com/ultranetcommand-neo/Crimson_OS_Zero_Drift_Gate) asks whether a proposed tool action is allowed before an agent executes it, with an executable gate and Lean 4 proofs.
 
 [**The information audit**](https://github.com/ultranetcommand-neo/zero-drift-information-audit) starts after execution. Twenty-one different histories share one summary. Try recovering the path from a record of the branch choices.
 
