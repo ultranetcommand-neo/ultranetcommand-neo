@@ -10,7 +10,7 @@ I build sovereign, local-first AI systems and publish reproducible work across m
 
 - [Crimson OS](https://github.com/ultranetcommand-neo/Crimson-OS) · Public reference workspace, bridge, cockpit API, and evidence checks.
 - [System architecture](CRIMSON.md) · Operator-in-control design, release cadence, and evidence rules.
-- [Zero Drift Gate](https://github.com/ultranetcommand-neo/Crimson_OS_Zero_Drift_Gate) · Executable pre-execution tool authorization with Lean 4 proofs ([DOI](https://doi.org/10.5281/zenodo.24850413)).
+- [Zero Drift Gate](https://github.com/ultranetcommand-neo/Crimson_OS_Zero_Drift_Gate) · Executable pre-execution tool authorization with Lean 4 proofs.
 
 ## Mathematics, geometry, physics and information theory
 
